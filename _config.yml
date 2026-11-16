@@ -133,4 +133,4 @@ contact_endpoint: ""
 ecommerce: true
 # Ordini (SMOKE TEST, nessun pagamento): URL dell'Apps Script. Vuoto = il pulsante 'Invia richiesta d'ordine' resta spento.
 ordini:
-  tracker: ""
+  tracker: "https://script.google.com/macros/s/AKfycbzS_BXbhdL5lonAPSMcLF0d0zxBgf4L38mxBrhGMSsKrDKp-vlYMCxuWmcUURnu6Vxn/exec"
